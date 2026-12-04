@@ -1,0 +1,40 @@
+{
+  "artifact_type": "intended_use",
+  "title": "研究型 CDS 产物头模板",
+  "version": "0.1.0",
+  "status": "draft",
+  "owner": "<responsible-team>",
+  "date": "<YYYY-MM-DD>",
+  "change_summary": "initial draft",
+  "intended_purpose": "<research question and estimand>",
+  "intended_users": "<researchers / reviewers>",
+  "population_scope": "aggregate or synthetic only",
+  "decision_role": "none - documentation only",
+  "prohibited_uses": [
+    "no diagnosis or classification of any person",
+    "no treatment recommendation, selection or modification",
+    "no patient-specific dose calculation",
+    "no triage, alarm or urgency determination",
+    "no automated patient-specific clinical decision",
+    "not for bedside or live clinical operation",
+    "does not replace professional judgment or validated systems",
+    "no FDA authorization, regulatory conformity or HIPAA compliance claim"
+  ],
+  "data_level": "synthetic",
+  "phi_confirmation": "no PHI or raw rows supplied",
+  "limitations": "<limitations>",
+  "uncertainty": "<uncertainty and missing data>",
+  "foreseeable_failure_modes": "<known failure modes>",
+  "external_validation_status": "not performed",
+  "subgroup_applicability": "not assessed",
+  "human_review_roles": "<qualified reviewer roles>",
+  "approval_status": "pending",
+  "source_citations": [
+    {"title": "<source>", "version": "<version>", "date": "<YYYY-MM-DD>"}
+  ],
+  "monitoring": "<monitoring plan>",
+  "change_control": "<versioning and change approval>",
+  "retirement": "<retirement criteria>",
+  "audit_expectations": "<what must be logged>",
+  "safety_statement": "Not for patient care or live clinical use."
+}

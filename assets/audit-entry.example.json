@@ -1,0 +1,15 @@
+{
+  "entry_id": "aud_8f3c2e9a",
+  "timestamp": "2026-12-05T09:30:00Z",
+  "user_id": "usr_31ad",
+  "patient_ref": "8f3c2e9a-0000-4000-8000-000000000000",
+  "action": "read",
+  "resource_type": "lab_result",
+  "resource_id": "lab_77c1",
+  "facility_id": "fac_04",
+  "ip_address": "192.0.2.10",
+  "session_id": "sess_9b21",
+  "changes": null,
+  "reason": "routine_review",
+  "notes": "Use opaque UUIDs only; never put names, MRNs or national IDs in audit text."
+}
